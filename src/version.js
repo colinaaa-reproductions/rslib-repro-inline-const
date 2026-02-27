@@ -1,0 +1,1 @@
+export { version as fooVersion } from './foo.js'
